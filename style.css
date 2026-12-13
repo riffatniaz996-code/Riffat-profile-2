@@ -1,0 +1,112 @@
+
+/* GENERAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5fc;
+    color: #333;
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #35234a;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 12px;
+}
+
+.nav-link:hover {
+    color: #d9b8ff !important;
+}
+
+/* HOME SECTION */
+.hero {
+    background: linear-gradient(135deg, #35234a, #9876b5);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.btn-custom {
+    background-color: #76519b;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.btn-custom:hover {
+    background-color: #563875;
+    color: white;
+}
+
+/* SECTION */
+.section-title {
+    color: #563875;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* SKILL CARDS */
+.skill-card {
+    border: none;
+    border-radius: 15px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* DETAILS CARD */
+.detail-card {
+    border: none;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+    background-color: #35234a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 576px) {
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .profile-img {
+        width: 145px;
+        height: 145px;
+    }
+}
