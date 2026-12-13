@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,90 +9,30 @@
     <title>Riffat Niaz | Personal Profile</title>
 
     <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
 
-    <style>
-        body {
-            background-color: #f8f5fc;
-            font-family: Arial, sans-serif;
-            color: #333;
-        }
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 
-        .navbar {
-            background-color: #35234a;
-        }
-
-        .hero {
-            background: linear-gradient(135deg, #35234a, #9876b5);
-            color: white;
-            text-align: center;
-            padding: 75px 20px;
-        }
-
-        .profile-img {
-            width: 180px;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 5px solid white;
-            margin-bottom: 20px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-
-        .section-title {
-            color: #563875;
-            font-weight: bold;
-            margin-bottom: 30px;
-        }
-
-        .skill-card {
-            border: none;
-            border-radius: 15px;
-            padding: 25px;
-            height: 100%;
-            transition: 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .detail-card {
-            border: none;
-            border-radius: 15px;
-        }
-
-        footer {
-            background-color: #35234a;
-            color: white;
-            padding: 22px;
-        }
-
-        @media(max-width: 576px) {
-            .hero h1 {
-                font-size: 30px;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
-    <!-- Navbar -->
+    <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="#home">
-                Riffat Niaz
-            </a>
+            <a class="navbar-brand" href="#">Riffat Niaz</a>
 
             <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu">
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
 
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" id="menu">
+            <div class="collapse navbar-collapse" id="navbarMenu">
 
                 <ul class="navbar-nav ms-auto">
 
@@ -117,24 +58,25 @@
     </nav>
 
 
-    <!-- Home Section -->
+    <!-- HOME SECTION -->
     <section class="hero" id="home">
 
         <div class="container">
 
-            <img src="./profile.png.png"
-                 alt="Riffat Niaz"
-                 class="profile-img">
+            <img src="profile.png.png"
+                alt="Riffat Niaz Profile Picture"
+                class="profile-img">
 
-            <h1 class="fw-bold">
-                Hello, I'm Riffat Niaz
-            </h1>
+            <h1>Hello, I'm Riffat Niaz</h1>
 
-            <p class="lead mt-3">
-                Welcome to My Personal Profile Website
+            <h4>Welcome to My Personal Profile</h4>
+
+            <p class="mt-3">
+                I am interested in technology, web development
+                and creative designing.
             </p>
 
-            <a href="#about" class="btn btn-light mt-3 px-4">
+            <a href="#about" class="btn btn-light mt-3">
                 About Me
             </a>
 
@@ -142,84 +84,23 @@
     </section>
 
 
-    <!-- About Section -->
-    <section class="container py-5" id="about">
+    <!-- ABOUT SECTION -->
+    <section class="py-5" id="about">
 
-        <h2 class="text-center section-title">
-            About Me
-        </h2>
+        <div class="container">
 
-        <div class="row justify-content-center">
+            <h2 class="section-title">About Me</h2>
 
-            <div class="col-md-9 text-center">
+            <div class="row justify-content-center">
 
-                <p class="fs-5">
-                    My name is Riffat Niaz. I am from Multan, Pakistan.
-                    I am interested in technology, web development,
-                    and creative designing. I enjoy learning new skills
-                    and improving my knowledge.
-                </p>
+                <div class="col-md-9 text-center">
 
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Skills Section -->
-    <section class="container py-5" id="skills">
-
-        <h2 class="text-center section-title">
-            My Skills
-        </h2>
-
-        <div class="row g-4 text-center">
-
-            <div class="col-md-4">
-                <div class="card skill-card shadow-sm">
-                    <h4>Graphic Designing</h4>
-                    <p>Creating creative and attractive designs.</p>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card skill-card shadow-sm">
-                    <h4>HTML</h4>
-                    <p>Creating the structure of web pages.</p>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card skill-card shadow-sm">
-                    <h4>CSS</h4>
-                    <p>Designing and styling web pages.</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- Personal Details -->
-    <section class="container py-5" id="details">
-
-        <h2 class="text-center section-title">
-            Personal Details
-        </h2>
-
-        <div class="row justify-content-center">
-
-            <div class="col-md-6">
-
-                <div class="card detail-card shadow-sm p-4">
-
-                    <p><strong>Name:</strong> Riffat Niaz</p>
-
-                    <p><strong>City:</strong> Multan, Pakistan</p>
-
-                    <p><strong>Skills:</strong> Graphic Designing, HTML, CSS</p>
-
-                    <p class="mb-0">
-                        <strong>Interests:</strong> Technology and Designing
+                    <p>
+                        My name is Riffat Niaz and I am from
+                        Multan, Pakistan. I am interested in
+                        technology, web development and creative
+                        designing. I enjoy learning new skills
+                        and improving my knowledge.
                     </p>
 
                 </div>
@@ -228,16 +109,115 @@
     </section>
 
 
-    <!-- Footer -->
-    <footer class="text-center">
-        <p class="mb-0">
-            © 2026 Riffat Niaz | Personal Profile
-        </p>
+    <!-- SKILLS SECTION -->
+    <section class="py-5 bg-light" id="skills">
+
+        <div class="container">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card skill-card text-center">
+                        <div class="card-body">
+                            <h4>Graphic Designing</h4>
+                            <p>
+                                Creating creative and attractive
+                                designs.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="card skill-card text-center">
+                        <div class="card-body">
+                            <h4>HTML</h4>
+                            <p>
+                                Creating the structure of web pages.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="card skill-card text-center">
+                        <div class="card-body">
+                            <h4>CSS</h4>
+                            <p>
+                                Designing and styling web pages.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PERSONAL DETAILS -->
+    <section class="py-5" id="details">
+
+        <div class="container">
+
+            <h2 class="section-title">Personal Details</h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-8">
+
+                    <div class="card detail-card">
+
+                        <div class="card-body">
+
+                            <p><strong>Name:</strong> Riffat Niaz</p>
+
+                            <p><strong>City:</strong> Multan, Pakistan</p>
+
+                            <p>
+                                <strong>Skills:</strong>
+                                Graphic Designing, HTML, CSS
+                            </p>
+
+                            <p>
+                                <strong>Interests:</strong>
+                                Technology, Web Development and Designing
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+            <p class="mb-0">
+                © 2026 Riffat Niaz | All Rights Reserved
+            </p>
+        </div>
+
     </footer>
 
 
     <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
 
 </body>
 </html>
